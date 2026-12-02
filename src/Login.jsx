@@ -17,12 +17,14 @@ function Login() {
 
   const [alerta, setAlerta] = useState({ status: "", message: "" });
   const [autenticado, setAutenticado] = useState(false);
+  // usestate de autenticado como falso
   const [carregando, setCarregando] = useState(false);
 
   useEffect(() => {
     const token = getToken();
     if (token != null) {
       setAutenticado(true);
+      // verificou c tem o token então tá autenticado e atualiza o usestade para true
     }
   }, []);
 
