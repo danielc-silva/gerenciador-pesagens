@@ -13,10 +13,15 @@ function Piquetes() {
   const [rotulo, setRotulo] = useState("");
   const [lotacaoMaxima, setLotacaoMaxima] = useState("");
   const [piquetes, setPiquetes] = useState([]);
+
+  
   const [mensagem, setMensagem] = useState("");
 
   // caso for null ta criando novo caso for um valor numeric tá editand
   const [idEdicao, setIdEdicao] = useState(null);
+
+
+
 
   const carregarPiquetes = async () => {
     try {
