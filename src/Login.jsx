@@ -14,8 +14,7 @@ function Login() {
   const [nome, setNome] = useState("");
   const [telefone, setTelefone] = useState("");
 
-  // eslint-disable-next-line no-unused-vars
-  const [tipo, setTipo] = useState("U");
+  const tipo = "U";
 
   const [alerta, setAlerta] = useState({ status: "", message: "" });
   const [autenticado, setAutenticado] = useState(false);
