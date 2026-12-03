@@ -224,9 +224,11 @@ function Login() {
             >
               {carregando ? "Cadastrando..." : "Criar Conta"}
             </button>
+            
 
             <div className="text-center">
               <button
+
                 type="button"
                 className="btn btn-link text-secondary text-decoration-none small"
                 onClick={() => {
@@ -237,10 +239,13 @@ function Login() {
                 Já tenho conta — Voltar para o Login
               </button>
             </div>
+
+            
           </form>
         )}
       </div>
     </div>
+
   );
 }
 
