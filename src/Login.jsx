@@ -205,18 +205,6 @@ function Login() {
             </div>
 
             <div className="mb-3">
-              <label className="form-label fw-semibold small">Tipo de Usuário:</label>
-              <select
-                className="form-select bg-white"
-                value={tipo}
-                onChange={(e) => setTipo(e.target.value)}
-              >
-                <option value="U">Usuário Comum / Operador (U)</option>
-                <option value="A">Administrador (A)</option>
-              </select>
-            </div>
-
-            <div className="mb-3">
               <label className="form-label fw-semibold small">Senha:</label>
               <input
                 type="password"
