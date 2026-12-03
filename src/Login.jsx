@@ -13,6 +13,8 @@ function Login() {
   const [senha, setSenha] = useState("");
   const [nome, setNome] = useState("");
   const [telefone, setTelefone] = useState("");
+
+  // eslint-disable-next-line no-unused-vars
   const [tipo, setTipo] = useState("U");
 
   const [alerta, setAlerta] = useState({ status: "", message: "" });
