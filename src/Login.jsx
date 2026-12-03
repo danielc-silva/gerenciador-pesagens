@@ -13,7 +13,8 @@ function Login() {
   const [senha, setSenha] = useState("");
   const [nome, setNome] = useState("");
   const [telefone, setTelefone] = useState("");
-  const [tipo, setTipo] = useState("U");
+
+  const tipo = "U";
 
   const [alerta, setAlerta] = useState({ status: "", message: "" });
   const [autenticado, setAutenticado] = useState(false);
@@ -28,6 +29,10 @@ function Login() {
     }
   }, []);
 
+
+
+
+  
   const acaoLogin = async (e) => {
     e.preventDefault();
     try {
