@@ -13,19 +13,26 @@ function Login() {
   const [senha, setSenha] = useState("");
   const [nome, setNome] = useState("");
   const [telefone, setTelefone] = useState("");
-  const [tipo, setTipo] = useState("U");
+
+  const tipo = "U";
 
   const [alerta, setAlerta] = useState({ status: "", message: "" });
   const [autenticado, setAutenticado] = useState(false);
+  // usestate de autenticado como falso
   const [carregando, setCarregando] = useState(false);
 
   useEffect(() => {
     const token = getToken();
     if (token != null) {
       setAutenticado(true);
+      // verificou c tem o token então tá autenticado e atualiza o usestade para true
     }
   }, []);
 
+
+
+
+  
   const acaoLogin = async (e) => {
     e.preventDefault();
     try {
@@ -203,18 +210,6 @@ function Login() {
             </div>
 
             <div className="mb-3">
-              <label className="form-label fw-semibold small">Tipo de Usuário:</label>
-              <select
-                className="form-select bg-white"
-                value={tipo}
-                onChange={(e) => setTipo(e.target.value)}
-              >
-                <option value="U">Usuário Comum / Operador (U)</option>
-                <option value="A">Administrador (A)</option>
-              </select>
-            </div>
-
-            <div className="mb-3">
               <label className="form-label fw-semibold small">Senha:</label>
               <input
                 type="password"
@@ -234,9 +229,11 @@ function Login() {
             >
               {carregando ? "Cadastrando..." : "Criar Conta"}
             </button>
+            
 
             <div className="text-center">
               <button
+
                 type="button"
                 className="btn btn-link text-secondary text-decoration-none small"
                 onClick={() => {
@@ -247,10 +244,13 @@ function Login() {
                 Já tenho conta — Voltar para o Login
               </button>
             </div>
+
+            
           </form>
         )}
       </div>
     </div>
+
   );
 }
 

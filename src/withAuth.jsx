@@ -3,6 +3,7 @@ import { getToken } from "./Autenticacao";
 
 const withAuth = (Component) => {
   const AuthRoute = () => {
+    // se nao tiver um token valido retorna pra tela de login novamente
     const isAuth = getToken() ? true : false;
     if (isAuth) {
       return <Component />;
